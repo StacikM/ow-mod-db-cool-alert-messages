@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "severity": "warning",
-  "message": "You are now an admin of OWML",
+  "message": ">0.0.0:You are now an admin of OWML",
   "url": "https://github.com",
   "urlLabel": "admin panel",
 }
