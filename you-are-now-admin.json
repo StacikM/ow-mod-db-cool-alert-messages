@@ -2,4 +2,6 @@
   "enabled": true,
   "severity": "info",
   "message": "You are now an admin of OWML",
+  "url": "",
+  "url_label": "admin panel",
 }
