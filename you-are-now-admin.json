@@ -3,5 +3,5 @@
   "severity": "info",
   "message": "You are now an admin of OWML",
   "url": "https://github.com",
-  "url_label": "admin panel",
+  "urlLabel": "admin panel",
 }
